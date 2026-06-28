@@ -1,0 +1,22 @@
+{
+  "imports": {
+    "./": "./",
+    "/": "./",
+    "preact": "https://esm.sh/preact@10.25.4",
+    "preact/": "https://esm.sh/preact@10.25.4/",
+    "esbuild": "https://deno.land/x/esbuild@v0.19.11/mod.js",
+    "esbuild-deno-loader": "https://deno.land/x/esbuild_deno_loader@0.8.5/mod.ts",
+    "goober": "npm:goober",
+    "goober/global": "npm:goober/global",
+    "http-server": "https://raw.githubusercontent.com/slabcache/http-server/main/mod.ts",
+    "sqlite": "https://deno.land/x/sqlite@v3.9.1/mod.ts",
+    "@shared/": "./source/shared/",
+    "@providers/": "./client/providers/",
+    "@pages/": "./client/pages/",
+    "@routes/": "./server/routes/",
+    "@server/": "./server/",
+    "@client/": "./client/",
+
+    "@models/": "./server/models/"
+  }
+}

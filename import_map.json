@@ -8,7 +8,7 @@
     "esbuild-deno-loader": "https://deno.land/x/esbuild_deno_loader@0.8.5/mod.ts",
     "goober": "npm:goober",
     "goober/global": "npm:goober/global",
-    "http-server": "https://raw.githubusercontent.com/slabcache/http-server/main/mod.ts",
+    "http-server": "https://raw.githubusercontent.com/slabcache/http-server/853357713510e01a314fdab48f70607476752930/mod.ts",
     "sqlite": "https://deno.land/x/sqlite@v3.9.1/mod.ts",
     "@shared/": "./source/shared/",
     "@providers/": "./client/providers/",
